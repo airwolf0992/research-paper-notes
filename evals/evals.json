@@ -1,0 +1,26 @@
+{
+  "skill_name": "research-paper-notes",
+  "evals": [
+    {
+      "id": 1,
+      "name": "pdf-input-test",
+      "prompt": "请帮我为这篇论文生成精读笔记：d:\\papers\\attention_is_all_you_need.pdf",
+      "expected_output": "一个完整的markdown文件（Attention-Is-All-You-Need-Reading-Notes.md），包含论文标题、作者、背景、贡献、技术方法、实验结果等所有十大核心部分，每个部分都有实质性内容，不是空白或占位符",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "arxiv-url-test",
+      "prompt": "我有一篇论文的arXiv链接，请按照精读笔记模板生成详细的阅读笔记：https://arxiv.org/abs/1706.03762",
+      "expected_output": "基于arXiv论文内容生成的完整精读笔记markdown文件，包含从网络获取的论文信息填充到所有模板字段中",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "title-only-test",
+      "prompt": "请为'BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding'这篇论文生成精读笔记",
+      "expected_output": "通过搜索找到论文信息后生成的完整精读笔记，包含BERT论文的所有关键信息（架构、预训练方法、实验结果等），严格按照模板格式输出",
+      "files": []
+    }
+  ]
+}
